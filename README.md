@@ -1,13 +1,13 @@
+<p align="center">
+  <img src="capa.jpg" alt="Python Cases: cinco análises de dados com o código aberto, de Joviano Silveira">
+</p>
+
 [![](https://img.shields.io/badge/Autor-Joviano_Silveira-red.svg)](https://www.joviano.com/)
 [![](https://img.shields.io/badge/Mentoria-F%C3%A1brica_de_Apps-orange.svg)](https://link.joviano.com/gh-python-cases)
 [![](https://img.shields.io/badge/Linkedin-blue.svg)](https://www.linkedin.com/in/jovianosilveira/)
 [![](https://img.shields.io/badge/Youtube-red.svg)](https://www.youtube.com/@jovianosilveira)
 [![](https://img.shields.io/badge/Instagram-blueviolet.svg)](https://www.instagram.com/jovi.silveira/)
 [![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
-
-<p align="center">
-  <img src="banner.png" alt="Python Cases, de Joviano Silveira">
-</p>
 
 # Python Cases
 
@@ -86,3 +86,7 @@ Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e co
 [![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
 
 <br clear="left">
+
+## Licença
+
+Código aberto, sob a [licença MIT](LICENSE): pode usar, copiar, mudar e distribuir, inclusive em projeto comercial, desde que mantenha o aviso de autoria. A licença vale para o código e os textos; os conjuntos de dados seguem os termos de quem os publicou.
