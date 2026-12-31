@@ -19,6 +19,8 @@
 
 Projetos de análise de dados com Python, com o código aberto para você abrir, rodar e adaptar. Cada pasta é um caso, com o caderno Jupyter (`.ipynb`), os dados e as imagens.
 
+Faz parte do [ia-projetos](https://github.com/jovianosilveira/ia-projetos), o índice dos projetos abertos do Joviano Silveira.
+
 ## Os casos
 
 ### [Traduzir textos](20200920_TraduzirTextos)
