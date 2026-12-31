@@ -21,13 +21,35 @@ Projetos de análise de dados com Python, com o código aberto para você abrir,
 
 ## Os casos
 
-| Caso | Quando | O que faz | Bibliotecas |
-|---|---|---|---|
-| [Traduzir textos](20200920_TraduzirTextos) | set/2020 | Traduz sozinho uma coluna de textos de um conjunto de dados. Como o serviço grátis do Google oscila, o código confere cada tradução e tenta de novo depois de 10 segundos quando o texto volta igual. | pandas, googletrans |
-| [Cotações de moedas e ações](20200923_DolarAcoes) | set/2020 | Três jeitos de baixar cotações históricas: Google Finanças pelo Google Planilhas, Yahoo Finanças pelo pandas_datareader e o dólar pela API do governo brasileiro. | pandas, pandas_datareader |
-| [Queimadas no Brasil, 2012 a 2019](20200930_QueimadasBrasil) | set/2020 | Baixa os dados de queimadas do portal dados.gov.br, trata e analisa o que eles mostram, com gráficos. A pasta guarda o endereço e o PDF da página de onde os dados saíram. | pandas, matplotlib, pywaffle |
-| [Airbnb em Santiago, Chile](20211215_AirbnbChile) | dez/2021 | Análise exploratória dos dados do Inside Airbnb: valores ausentes, distribuição, pontos fora da curva, preço médio, correlação, tipo de imóvel mais alugado, região mais cara e os imóveis no mapa. | pandas, seaborn, folium |
-| [Fraudes em cartão de crédito](20220102_FrudesCartoesCredito) | jan/2022 | Detecta transações fraudulentas: análise exploratória, padronização, treino e teste com dados desbalanceados e balanceados, e regressão logística avaliada pela curva ROC. Feito no curso Data Science na Prática, com mentoria de Carlos Melo e Rafael Duarte. | pandas, scikit-learn, seaborn |
+### [Traduzir textos](20200920_TraduzirTextos)
+
+<sub>setembro de 2020 · pandas, googletrans</sub>
+
+Traduz sozinho uma coluna de textos de um conjunto de dados. Como o serviço grátis do Google oscila, o código confere cada tradução e tenta de novo depois de 10 segundos quando o texto volta igual.
+
+### [Cotações de moedas e ações](20200923_DolarAcoes)
+
+<sub>setembro de 2020 · pandas, pandas_datareader</sub>
+
+Três jeitos de baixar cotações históricas: Google Finanças pelo Google Planilhas, Yahoo Finanças pelo pandas_datareader e o dólar pela API do governo brasileiro.
+
+### [Queimadas no Brasil, 2012 a 2019](20200930_QueimadasBrasil)
+
+<sub>setembro de 2020 · pandas, matplotlib, pywaffle</sub>
+
+Baixa os dados de queimadas do portal dados.gov.br, trata e analisa o que eles mostram, com gráficos. A pasta guarda o endereço e o PDF da página de onde os dados saíram.
+
+### [Airbnb em Santiago, Chile](20211215_AirbnbChile)
+
+<sub>dezembro de 2021 · pandas, seaborn, folium</sub>
+
+Análise exploratória dos dados do Inside Airbnb: valores ausentes, distribuição, pontos fora da curva, preço médio, correlação, tipo de imóvel mais alugado, região mais cara e os imóveis no mapa.
+
+### [Fraudes em cartão de crédito](20220102_FrudesCartoesCredito)
+
+<sub>janeiro de 2022 · pandas, scikit-learn, seaborn</sub>
+
+Detecta transações fraudulentas: análise exploratória, padronização, treino e teste com dados desbalanceados e balanceados, e regressão logística avaliada pela curva ROC. Feito no curso Data Science na Prática, com mentoria de Carlos Melo e Rafael Duarte.
 
 Os dados do caso de fraudes estão compactados em `dados/creditcard.zip`, com 69 MB.
 
